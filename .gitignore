@@ -1,0 +1,9 @@
+node_modules/
+.venv/
+__pycache__/
+mirror/
+*.pyc
+*.log
+.DS_Store
+artifacts/
+dashboard-state.json

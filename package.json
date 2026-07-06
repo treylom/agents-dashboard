@@ -1,0 +1,27 @@
+{
+  "name": "agents-dashboard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "collect": ".venv/bin/python collector.py --once",
+    "serve": ".venv/bin/python server.py --host 127.0.0.1 --port 8787",
+    "verify:state": ".venv/bin/python scripts/verify_state.py dashboard-state.json",
+    "verify:ui": "node scripts/capture_dashboard.js http://127.0.0.1:8787",
+    "test": "node --check public/app.js && node --check agent-office/collectors/claude-code.js && node --check scripts/capture_dashboard.js && node --check scripts/capture_mobile.js && node --check scripts/verify_office_scroll.js && node --check scripts/verify_collector_refresh.js && node --check scripts/verify_connector_no_overlap.js && node --check scripts/verify_r25_ui.js && node --check scripts/verify_office_v2.js && node --check scripts/verify_r2_feedback.js && node --check scripts/verify_r3_feedback.js && node --check scripts/verify_r4_feedback.js && node --check scripts/verify_eprep_public_hygiene.js && node --check scripts/verify_phase_e_package.js && .venv/bin/python -m py_compile collector.py server.py collectors/*.py scripts/verify_state.py scripts/push_mirror.py scripts/verify_control_surface.py && .venv/bin/python scripts/verify_control_surface.py && node scripts/verify_r2_feedback.js && node scripts/verify_r3_feedback.js && node scripts/verify_r4_feedback.js && node scripts/verify_eprep_public_hygiene.js && node scripts/verify_phase_e_package.js",
+    "test:mirror": "node --check mirror/app.js && node --check mirror/auth-core.js && node --check mirror/api/send.js && node --check mirror/api/send-config.js && node --check mirror/middleware.js && node --check scripts/verify_mirror_static.js && node scripts/verify_mirror_static.js && node scripts/verify_mirror_api.mjs",
+    "test:all": "npm test && npm run test:mirror"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@astryxdesign/core": "^0.1.2",
+    "@astryxdesign/theme-neutral": "^0.1.2"
+  },
+  "devDependencies": {
+    "@astryxdesign/cli": "^0.1.2",
+    "playwright": "^1.61.1"
+  }
+}

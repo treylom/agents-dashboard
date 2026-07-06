@@ -1,0 +1,161 @@
+{
+  "meta": {
+    "collected_at": "2026-01-01T09:00:00",
+    "schema_version": "p0-1",
+    "proof_class": "sample",
+    "source": "synthetic-demo"
+  },
+  "works": [
+    {
+      "id": "demo-landing-page-redesign",
+      "title": "landing-page-redesign",
+      "polarity": "active",
+      "stage": "build",
+      "estimated": true,
+      "stage_matched_hint": false,
+      "progress": {
+        "events_today": 14
+      },
+      "participants": [
+        "karpathy",
+        "sonseokhee"
+      ],
+      "last_activity": "10:42",
+      "last_note": "hero section variants ready for review",
+      "stale": false,
+      "workflow": [
+        {
+          "ts": "09:12:03",
+          "bot": "karpathy",
+          "status": "kickoff",
+          "note": "scope agreed: hero, pricing, FAQ"
+        },
+        {
+          "ts": "10:05:44",
+          "bot": "sonseokhee",
+          "status": "build",
+          "note": "hero section implemented, responsive pass done"
+        },
+        {
+          "ts": "10:42:19",
+          "bot": "sonseokhee",
+          "status": "review-request",
+          "note": "two variants posted for feedback"
+        }
+      ]
+    },
+    {
+      "id": "demo-search-quality-benchmark",
+      "title": "search-quality-benchmark",
+      "polarity": "active",
+      "stage": "measure",
+      "estimated": true,
+      "stage_matched_hint": false,
+      "progress": {
+        "events_today": 9
+      },
+      "participants": [
+        "konan",
+        "karpathy"
+      ],
+      "last_activity": "10:30",
+      "last_note": "gold set run 2 of 3 complete",
+      "stale": false,
+      "workflow": [
+        {
+          "ts": "09:40:11",
+          "bot": "konan",
+          "status": "design",
+          "note": "18-question gold set drafted"
+        },
+        {
+          "ts": "10:30:52",
+          "bot": "konan",
+          "status": "measure",
+          "note": "run 2 accuracy 78%, latency within budget"
+        }
+      ]
+    },
+    {
+      "id": "demo-weekly-report-automation",
+      "title": "weekly-report-automation",
+      "polarity": "done",
+      "stage": "done",
+      "estimated": false,
+      "stage_matched_hint": true,
+      "progress": {
+        "events_today": 5
+      },
+      "participants": [
+        "strange",
+        "geuljaegyeong"
+      ],
+      "last_activity": "09:55",
+      "last_note": "report template shipped and scheduled",
+      "stale": false,
+      "workflow": [
+        {
+          "ts": "09:20:37",
+          "bot": "strange",
+          "status": "schedule",
+          "note": "weekly trigger registered"
+        },
+        {
+          "ts": "09:55:08",
+          "bot": "geuljaegyeong",
+          "status": "done",
+          "note": "copy review clean, template shipped"
+        }
+      ]
+    }
+  ],
+  "bots": [
+    {
+      "id": "karpathy",
+      "active_work_ids": [
+        "demo-landing-page-redesign",
+        "demo-search-quality-benchmark"
+      ],
+      "status": "active",
+      "multitask": true
+    },
+    {
+      "id": "konan",
+      "active_work_ids": [
+        "demo-search-quality-benchmark"
+      ],
+      "status": "active",
+      "multitask": false
+    },
+    {
+      "id": "strange",
+      "active_work_ids": [
+        "demo-weekly-report-automation"
+      ],
+      "status": "idle",
+      "multitask": false
+    },
+    {
+      "id": "sonseokhee",
+      "active_work_ids": [
+        "demo-landing-page-redesign"
+      ],
+      "status": "active",
+      "multitask": false
+    },
+    {
+      "id": "geuljaegyeong",
+      "active_work_ids": [
+        "demo-weekly-report-automation"
+      ],
+      "status": "idle",
+      "multitask": false
+    },
+    {
+      "id": "hassabis",
+      "active_work_ids": [],
+      "status": "idle",
+      "multitask": false
+    }
+  ]
+}

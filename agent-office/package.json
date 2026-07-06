@@ -1,0 +1,21 @@
+{
+  "name": "agent-office",
+  "version": "1.0.0",
+  "description": "Agent Office - Claude Code ecosystem dashboard",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js --open"
+  },
+  "dependencies": {
+    "chokidar": "^4.0.3",
+    "express": "^5.1.0",
+    "js-yaml": "^4.1.0",
+    "ws": "^8.20.0"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.5",
+    "supertest": "^7.2.2"
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "name": "agent-office-demo",
+  "description": "Sanitized Agent Office demo data for portable dashboard installs.",
+  "generated_at": "2026-07-06T08:04:00+09:00",
+  "office_state": {
+    "active_meeting_rooms": [
+      {
+        "id": "demo-room-phase-e",
+        "thread_id": "demo-room-phase-e",
+        "label": "phase-e-demo",
+        "manifest_file": "meeting-watchdog-demo-room-phase-e.yaml"
+      }
+    ],
+    "events": [
+      {
+        "ts": 1783292400000,
+        "type": "meeting_start",
+        "bot": "",
+        "label": "meeting start - phase-e-demo",
+        "ref": "meeting:demo-room-phase-e"
+      },
+      {
+        "ts": 1783292460000,
+        "type": "completion_report",
+        "bot": "konan",
+        "label": "collector check complete",
+        "ref": "completion:collector-check"
+      },
+      {
+        "ts": 1783292520000,
+        "type": "needs_input",
+        "bot": "karpathy",
+        "label": "operator input needed",
+        "ref": "needs-input:demo-approval"
+      }
+    ],
+    "sessions": [
+      {
+        "session_id": "demo-karpathy",
+        "bot": "karpathy",
+        "state": "work",
+        "zone": "desk",
+        "meeting_room": null,
+        "hook_event_name": "PostToolUse",
+        "tool_name": "Bash",
+        "cwd": "[demo]",
+        "ts": 1783292400000
+      },
+      {
+        "session_id": "demo-konan",
+        "bot": "konan",
+        "state": "talk",
+        "zone": "meet",
+        "meeting_room": {
+          "id": "demo-room-phase-e",
+          "thread_id": "demo-room-phase-e",
+          "label": "phase-e-demo",
+          "manifest_file": "meeting-watchdog-demo-room-phase-e.yaml"
+        },
+        "hook_event_name": "PostToolUse",
+        "tool_name": "mcp__discord__reply",
+        "cwd": "[demo]",
+        "ts": 1783292460000
+      },
+      {
+        "session_id": "demo-sonseokhee",
+        "bot": "sonseokhee",
+        "state": "work",
+        "zone": "desk",
+        "meeting_room": null,
+        "hook_event_name": "PostToolUse",
+        "tool_name": "Edit",
+        "cwd": "[demo]",
+        "ts": 1783292520000
+      }
+    ]
+  },
+  "km_workflow": {
+    "progress": {
+      "agents": [
+        {
+          "agent": "karpathy",
+          "task": "Control tower review",
+          "progress": 96,
+          "note": "active",
+          "officeState": "work",
+          "officeZone": "desk"
+        },
+        {
+          "agent": "konan",
+          "task": "Meeting replay check",
+          "progress": 72,
+          "note": "meeting",
+          "officeState": "talk",
+          "officeZone": "meet",
+          "meetingRoom": {
+            "id": "demo-room-phase-e",
+            "thread_id": "demo-room-phase-e",
+            "label": "phase-e-demo"
+          }
+        },
+        {
+          "agent": "strange",
+          "task": "Completion gate",
+          "progress": 100,
+          "note": "complete",
+          "officeState": "idle",
+          "officeZone": "desk"
+        },
+        {
+          "agent": "geuljaegyeong",
+          "task": "Copy review",
+          "progress": 35,
+          "note": "waiting",
+          "officeState": "idle",
+          "officeZone": "desk"
+        },
+        {
+          "agent": "aktofu",
+          "task": "Public package sync",
+          "progress": 64,
+          "note": "active",
+          "officeState": "work",
+          "officeZone": "desk"
+        },
+        {
+          "agent": "sonseokhee",
+          "task": "Collector abstraction",
+          "progress": 88,
+          "note": "working",
+          "officeState": "work",
+          "officeZone": "desk"
+        }
+      ]
+    },
+    "officeRooms": [
+      {
+        "id": "demo-room-phase-e",
+        "thread_id": "demo-room-phase-e",
+        "label": "phase-e-demo",
+        "manifest_file": "meeting-watchdog-demo-room-phase-e.yaml"
+      }
+    ],
+    "officeEvents": [
+      {
+        "ts": 1783292400000,
+        "type": "meeting_start",
+        "bot": "",
+        "label": "meeting start - phase-e-demo",
+        "ref": "meeting:demo-room-phase-e"
+      },
+      {
+        "ts": 1783292460000,
+        "type": "completion_report",
+        "bot": "konan",
+        "label": "collector check complete",
+        "ref": "completion:collector-check"
+      },
+      {
+        "ts": 1783292520000,
+        "type": "needs_input",
+        "bot": "karpathy",
+        "label": "operator input needed",
+        "ref": "needs-input:demo-approval"
+      }
+    ]
+  },
+  "replay": {
+    "date": "2026-07-06",
+    "timeline": [
+      {
+        "kind": "event",
+        "ts": 1783292400000,
+        "event": {
+          "type": "meeting_start",
+          "bot": "",
+          "label": "meeting start - phase-e-demo",
+          "ref": "meeting:demo-room-phase-e"
+        }
+      },
+      {
+        "kind": "snapshot",
+        "ts": 1783292460000,
+        "snapshot": {
+          "session_id": "demo-konan",
+          "bot": "konan",
+          "state": "talk",
+          "zone": "meet",
+          "meeting_room": {
+            "id": "demo-room-phase-e",
+            "thread_id": "demo-room-phase-e",
+            "label": "phase-e-demo",
+            "manifest_file": "meeting-watchdog-demo-room-phase-e.yaml"
+          },
+          "active_meeting_rooms": [
+            {
+              "id": "demo-room-phase-e",
+              "thread_id": "demo-room-phase-e",
+              "label": "phase-e-demo",
+              "manifest_file": "meeting-watchdog-demo-room-phase-e.yaml"
+            }
+          ],
+          "events": [],
+          "hook_event_name": "OfficeStateSnapshot",
+          "tool_name": "",
+          "cwd": "[demo]",
+          "ts": 1783292460000
+        }
+      }
+    ]
+  }
+}

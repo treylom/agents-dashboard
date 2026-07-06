@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "sonseokhee",
+    "cwdIncludes": ["/.discord-bots/sonseokhee"]
+  },
+  {
+    "slug": "strange",
+    "cwdIncludes": ["/040-Schedule"]
+  },
+  {
+    "slug": "geuljaegyeong",
+    "aliases": ["gjk", "글재경"],
+    "cwdIncludes": ["/010-Mine"]
+  },
+  {
+    "slug": "hassabis",
+    "aliases": ["hs", "허사비스"],
+    "cwdIncludes": ["agent-hassabis"]
+  },
+  {
+    "slug": "aktofu",
+    "cwdIncludes": ["agent-korea"]
+  },
+  {
+    "slug": "konan",
+    "cwdEndsWith": ["/AI_Second_Brain", "/ai-second-brain"]
+  },
+  {
+    "slug": "karpathy",
+    "cwdEndsWith": ["/obsidian-ai-vault"]
+  }
+]

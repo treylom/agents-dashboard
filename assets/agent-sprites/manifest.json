@@ -1,0 +1,138 @@
+{
+  "ok": true,
+  "generator": "scripts/generate_office_sprites.py",
+  "sprite_gen_root": "[sprite-gen-root]",
+  "contract": {
+    "states": [
+      "idle",
+      "walk",
+      "work",
+      "talk",
+      "sleep"
+    ],
+    "columns": 4,
+    "frameWidth": 48,
+    "frameHeight": 64
+  },
+  "bots": [
+    {
+      "id": "karpathy",
+      "atlas": "assets/agent-sprites/karpathy-atlas.png",
+      "manifest": "assets/agent-sprites/karpathy-manifest.json",
+      "width": 192,
+      "height": 320,
+      "states": [
+        "idle",
+        "walk",
+        "work",
+        "talk",
+        "sleep"
+      ],
+      "columns": 4,
+      "frameWidth": 48,
+      "frameHeight": 64
+    },
+    {
+      "id": "konan",
+      "atlas": "assets/agent-sprites/konan-atlas.png",
+      "manifest": "assets/agent-sprites/konan-manifest.json",
+      "width": 192,
+      "height": 320,
+      "states": [
+        "idle",
+        "walk",
+        "work",
+        "talk",
+        "sleep"
+      ],
+      "columns": 4,
+      "frameWidth": 48,
+      "frameHeight": 64
+    },
+    {
+      "id": "sonseokhee",
+      "atlas": "assets/agent-sprites/sonseokhee-atlas.png",
+      "manifest": "assets/agent-sprites/sonseokhee-manifest.json",
+      "width": 192,
+      "height": 320,
+      "states": [
+        "idle",
+        "walk",
+        "work",
+        "talk",
+        "sleep"
+      ],
+      "columns": 4,
+      "frameWidth": 48,
+      "frameHeight": 64
+    },
+    {
+      "id": "strange",
+      "atlas": "assets/agent-sprites/strange-atlas.png",
+      "manifest": "assets/agent-sprites/strange-manifest.json",
+      "width": 192,
+      "height": 320,
+      "states": [
+        "idle",
+        "walk",
+        "work",
+        "talk",
+        "sleep"
+      ],
+      "columns": 4,
+      "frameWidth": 48,
+      "frameHeight": 64
+    },
+    {
+      "id": "geuljaegyeong",
+      "atlas": "assets/agent-sprites/geuljaegyeong-atlas.png",
+      "manifest": "assets/agent-sprites/geuljaegyeong-manifest.json",
+      "width": 192,
+      "height": 320,
+      "states": [
+        "idle",
+        "walk",
+        "work",
+        "talk",
+        "sleep"
+      ],
+      "columns": 4,
+      "frameWidth": 48,
+      "frameHeight": 64
+    },
+    {
+      "id": "aktofu",
+      "atlas": "assets/agent-sprites/aktofu-atlas.png",
+      "manifest": "assets/agent-sprites/aktofu-manifest.json",
+      "width": 192,
+      "height": 320,
+      "states": [
+        "idle",
+        "walk",
+        "work",
+        "talk",
+        "sleep"
+      ],
+      "columns": 4,
+      "frameWidth": 48,
+      "frameHeight": 64
+    },
+    {
+      "id": "hassabis",
+      "atlas": "assets/agent-sprites/hassabis-atlas.png",
+      "manifest": "assets/agent-sprites/hassabis-manifest.json",
+      "width": 192,
+      "height": 320,
+      "states": [
+        "idle",
+        "walk",
+        "work",
+        "talk",
+        "sleep"
+      ],
+      "columns": 4,
+      "frameWidth": 48,
+      "frameHeight": 64
+    }
+  ]
+}

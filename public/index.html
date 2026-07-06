@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="dark light">
+    <title>Agent Office</title>
+    <link rel="stylesheet" href="/styles.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="/office" data-route>
+          <span class="brand-mark"></span>
+          <span>Agent Office</span>
+        </a>
+        <nav class="nav-tabs" aria-label="Dashboard views">
+          <a href="/office" data-route>Office</a>
+          <a href="/events" data-route>Events</a>
+          <a href="/demo" data-route>Demo</a>
+          <a href="/board" data-route>Board</a>
+          <a href="/workload" data-route>Workload</a>
+          <a href="/control" data-route>Control</a>
+        </nav>
+        <div class="topbar-actions">
+          <button id="topbarActionsToggle" class="topbar-actions-toggle" data-topbar-actions-toggle type="button" aria-expanded="false" aria-controls="relayActionsPanel" title="Send message">
+            <span>Send</span>
+          </button>
+          <div id="relayActionsPanel" class="relay-form-collapsible">
+            <form id="relayForm" class="relay-form" autocomplete="off">
+              <select id="relayTarget" aria-label="Relay target"></select>
+              <input id="relayMessage" type="text" maxlength="1600" placeholder="Send message" aria-label="Dashboard message">
+              <button type="submit">Send</button>
+            </form>
+          </div>
+          <span class="refresh-pill"><span id="refreshDot"></span><span id="countdown">10s</span></span>
+          <button id="themeToggle" class="theme-toggle" type="button" aria-label="Toggle theme">
+            <span class="theme-icon"></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="summary-grid" id="summaryStats" aria-label="Summary stats"></section>
+        <section class="source-row" aria-label="Source freshness">
+          <div>
+            <span class="eyebrow">source</span>
+            <strong id="sourceName">loading</strong>
+            <span id="sourceAge" class="source-age"></span>
+            <span id="sourceHint" class="source-hint">Last update pending.</span>
+          </div>
+          <div class="freshness" id="freshnessDots"></div>
+        </section>
+        <section id="viewRoot" class="view-root" aria-live="polite"></section>
+      </main>
+    </div>
+
+    <template id="officeReplayControlsTemplate">
+      <div class="office-replay-controls" id="office-replay-controls">
+        <label class="office-replay-label" for="office-replay-date">Replay</label>
+        <input class="office-replay-date" id="office-replay-date" type="date">
+        <button class="replay-btn" id="office-replay-load" type="button">Load</button>
+        <button class="replay-btn" id="office-replay-play" type="button">Play</button>
+        <button class="replay-btn" id="office-replay-pause" type="button">Pause</button>
+        <button class="replay-btn replay-btn-active" data-replay-speed="1" type="button">x1</button>
+        <button class="replay-btn" data-replay-speed="4" type="button">x4</button>
+        <button class="replay-btn" data-replay-speed="16" type="button">x16</button>
+        <button class="replay-btn" id="office-replay-live" type="button">Live</button>
+        <span class="office-replay-status" id="office-replay-status">live mode</span>
+        <input class="office-replay-seek" id="office-replay-seek" type="range" min="0" max="0" value="0" step="1" aria-label="Replay timeline seek">
+        <span class="office-replay-position" id="office-replay-position">0/0</span>
+        <input class="office-replay-jump" id="office-replay-jump" type="datetime-local" aria-label="Replay timestamp jump">
+        <button class="replay-btn" id="office-replay-jump-btn" type="button">Jump</button>
+      </div>
+    </template>
+
+    <script src="/pixel-office.js" defer></script>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

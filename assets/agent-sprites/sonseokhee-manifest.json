@@ -1,0 +1,192 @@
+{
+  "characterId": "sonseokhee",
+  "engine": "component-row",
+  "game_input": "sonseokhee-atlas.png",
+  "degraded_static_fallback": false,
+  "curation_applied": false,
+  "sprite_sheet_alpha": "sonseokhee-atlas.png",
+  "sprite_sheet_alpha_report": "sprite-sheet-alpha.report.json",
+  "base_image": "assets/avatar-sonseokhee.png",
+  "cell": {
+    "width": 48,
+    "height": 64
+  },
+  "chroma_key": {
+    "enabled": false
+  },
+  "animation": {
+    "cellWidth": 48,
+    "cellHeight": 64,
+    "columns": 4,
+    "rows": {
+      "idle": {
+        "row": 0,
+        "frames": 4,
+        "fps": 4,
+        "loop": true
+      },
+      "walk": {
+        "row": 1,
+        "frames": 4,
+        "fps": 8,
+        "loop": true
+      },
+      "work": {
+        "row": 2,
+        "frames": 4,
+        "fps": 8,
+        "loop": true
+      },
+      "talk": {
+        "row": 3,
+        "frames": 4,
+        "fps": 8,
+        "loop": true
+      },
+      "sleep": {
+        "row": 4,
+        "frames": 4,
+        "fps": 4,
+        "loop": true
+      }
+    }
+  },
+  "frame_layout": {
+    "sheetWidth": 192,
+    "sheetHeight": 320,
+    "cellWidth": 48,
+    "cellHeight": 64,
+    "rows": {
+      "idle": [
+        {
+          "x": 0,
+          "y": 0,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 48,
+          "y": 0,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 96,
+          "y": 0,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 144,
+          "y": 0,
+          "w": 48,
+          "h": 64
+        }
+      ],
+      "walk": [
+        {
+          "x": 0,
+          "y": 64,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 48,
+          "y": 64,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 96,
+          "y": 64,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 144,
+          "y": 64,
+          "w": 48,
+          "h": 64
+        }
+      ],
+      "work": [
+        {
+          "x": 0,
+          "y": 128,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 48,
+          "y": 128,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 96,
+          "y": 128,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 144,
+          "y": 128,
+          "w": 48,
+          "h": 64
+        }
+      ],
+      "talk": [
+        {
+          "x": 0,
+          "y": 192,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 48,
+          "y": 192,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 96,
+          "y": 192,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 144,
+          "y": 192,
+          "w": 48,
+          "h": 64
+        }
+      ],
+      "sleep": [
+        {
+          "x": 0,
+          "y": 256,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 48,
+          "y": 256,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 96,
+          "y": 256,
+          "w": 48,
+          "h": 64
+        },
+        {
+          "x": 144,
+          "y": 256,
+          "w": 48,
+          "h": 64
+        }
+      ]
+    }
+  }
+}

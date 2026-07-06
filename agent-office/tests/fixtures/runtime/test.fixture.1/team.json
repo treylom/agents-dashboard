@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "team_id": "test.fixture.1",
+  "name": "test",
+  "origin": "tofu-at",
+  "created_at": "2026-04-14T10:00:00Z",
+  "completed_at": null,
+  "nodes": [
+    { "id": "lead", "role": "lead", "model": "claude-opus-4-6" }
+  ],
+  "teammate_mode": "tmux",
+  "worker_count": 1
+}

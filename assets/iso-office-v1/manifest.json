@@ -1,0 +1,52 @@
+{
+  "version": "iso-office-v1",
+  "date": "2026-07-05",
+  "spec": "meetings/2026-07-02-live-dashboard/101-isometric-office-implementation-spec.md",
+  "rawGeneratedDir": "generated/2026-07-05",
+  "characters": {
+    "char-aktofu-idle-01": "characters/char-aktofu-idle-01.png",
+    "char-aktofu-sleep-01": "characters/char-aktofu-sleep-01.png",
+    "char-aktofu-talk-01": "characters/char-aktofu-talk-01.png",
+    "char-aktofu-walk-01": "characters/char-aktofu-walk-01.png",
+    "char-aktofu-work-01": "characters/char-aktofu-work-01.png",
+    "char-gjk-idle-01": "characters/char-gjk-idle-01.png",
+    "char-gjk-sleep-01": "characters/char-gjk-sleep-01.png",
+    "char-gjk-talk-01": "characters/char-gjk-talk-01.png",
+    "char-gjk-walk-01": "characters/char-gjk-walk-01.png",
+    "char-gjk-work-01": "characters/char-gjk-work-01.png",
+    "char-karpathy-idle-01": "characters/char-karpathy-idle-01.png",
+    "char-karpathy-sleep-01": "characters/char-karpathy-sleep-01.png",
+    "char-karpathy-talk-01": "characters/char-karpathy-talk-01.png",
+    "char-karpathy-walk-01": "characters/char-karpathy-walk-01.png",
+    "char-karpathy-work-01": "characters/char-karpathy-work-01.png",
+    "char-konan-idle-01": "characters/char-konan-idle-01.png",
+    "char-konan-sleep-01": "characters/char-konan-sleep-01.png",
+    "char-konan-talk-01": "characters/char-konan-talk-01.png",
+    "char-konan-walk-01": "characters/char-konan-walk-01.png",
+    "char-konan-work-01": "characters/char-konan-work-01.png",
+    "char-sonseokhee-idle-01": "characters/char-sonseokhee-idle-01.png",
+    "char-sonseokhee-sleep-01": "characters/char-sonseokhee-sleep-01.png",
+    "char-sonseokhee-talk-01": "characters/char-sonseokhee-talk-01.png",
+    "char-sonseokhee-walk-01": "characters/char-sonseokhee-walk-01.png",
+    "char-sonseokhee-work-01": "characters/char-sonseokhee-work-01.png",
+    "char-strange-idle-01": "characters/char-strange-idle-01.png",
+    "char-strange-sleep-01": "characters/char-strange-sleep-01.png",
+    "char-strange-talk-01": "characters/char-strange-talk-01.png",
+    "char-strange-walk-01": "characters/char-strange-walk-01.png",
+    "char-strange-work-01": "characters/char-strange-work-01.png",
+    "char-hassabis-idle-01": "characters/char-hassabis-idle-01.png",
+    "char-hassabis-walk-01": "characters/char-hassabis-walk-01.png",
+    "char-hassabis-work-01": "characters/char-hassabis-work-01.png",
+    "char-hassabis-talk-01": "characters/char-hassabis-talk-01.png",
+    "char-hassabis-sleep-01": "characters/char-hassabis-sleep-01.png"
+  },
+  "backgrounds": {
+    "dark": "backgrounds/office-dark-zones-01.png",
+    "warm": "backgrounds/office-warm-zones-01.png"
+  },
+  "logs": {
+    "promptCheck": "logs/check-prompt-stage1.tsv",
+    "characters": "logs/stage1-character-assets.tsv",
+    "backgrounds": "logs/stage1-background-assets.tsv"
+  }
+}
